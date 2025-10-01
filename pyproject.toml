@@ -1,0 +1,12 @@
+[project]
+name = "gmeet"
+version = "0.1.0"
+description = "A dynamic MCP server for Google Meet"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "mcp[cli]>=1.15.0",
+    "google-api-python-client>=2.0.0",
+    "google-auth-httplib2>=0.1.0",
+    "google-auth-oauthlib>=0.7.0",
+]
